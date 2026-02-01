@@ -1,0 +1,14 @@
+body { font-family: Arial, sans-serif; max-width: 1000px; margin: 24px auto; padding: 0 12px; }
+nav { display:flex; gap:10px; flex-wrap:wrap; margin: 10px 0 20px; }
+nav a { text-decoration:none; padding:8px 12px; border:1px solid #ddd; border-radius:10px; color:#111; }
+nav a.active { background:#111; color:#fff; border-color:#111; }
+.card { border: 1px solid #ddd; border-radius: 12px; padding: 16px; margin: 16px 0; }
+.row { display:flex; gap:10px; flex-wrap:wrap; margin-top:10px; align-items:center; }
+.grid { display:grid; grid-template-columns: repeat(3, 1fr); gap:10px; margin-top:10px; }
+input { padding: 10px; border: 1px solid #ccc; border-radius: 10px; width: 100%; }
+button { padding: 10px 14px; border: 0; border-radius: 10px; cursor:pointer; }
+button.secondary { background:#efefef; }
+button.danger { background:#ffd6d6; }
+pre { background:#0b1020; color:#d7e3ff; padding:12px; border-radius:12px; overflow:auto; }
+.small { opacity:.8; font-size:14px; }
+@media (max-width: 900px){ .grid { grid-template-columns: 1fr; } }

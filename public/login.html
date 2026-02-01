@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body data-page="login">
+  <h1>Clothing Store</h1>
+
+  <nav>
+    <a href="./login.html" data-page="login">Login</a>
+    <a href="./products.html" data-page="products">Products</a>
+    <a href="./orders.html" data-page="orders">Orders</a>
+    <a href="./analytics.html" data-page="analytics">Analytics</a>
+  </nav>
+
+  <section class="card">
+    <h2>Auth</h2>
+
+    <div class="grid">
+      <input id="name" placeholder="name (register)" />
+      <input id="email" placeholder="email" />
+      <input id="password" type="password" placeholder="password" />
+    </div>
+
+    <div class="row">
+      <button id="btnRegister">Register</button>
+      <button id="btnLogin">Login</button>
+      <button id="btnLogout" class="secondary">Logout</button>
+    </div>
+
+    <div class="small">Token: <span id="tokenPreview">none</span></div>
+    <pre id="out"></pre>
+  </section>
+
+  <script src="./app.js"></script>
+</body>
+</html>
